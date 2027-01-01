@@ -53,7 +53,7 @@
   },
   "dependencies": {
     "@google/genai": "^2.10.0",
-    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@zwave-js/core": "^15.25.2",
     "yargs": "^18.0.0"
   },
